@@ -66,7 +66,7 @@ test("createUser makes user retrievable", async () => {
 });
 ```
 
-**同义反复的测试**：期望值重复了实现逻辑，因此测试从构造上就会通过。
+**照抄实现逻辑来计算期望值的测试**：期望值重复了实现逻辑，因此测试从构造上就会通过。
 
 ```typescript
 // BAD: Expected value is recomputed the way the code computes it
